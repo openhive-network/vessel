@@ -37,7 +37,7 @@ stages:
   - package
 
 default:
-  tags: [public-runner-docker]
+  tags: [public-runner-docker, $RUNNER_TRUST]
   image: ${NODE_TEST_TOOLS_IMAGE}
   cache:
     key:
